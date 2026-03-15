@@ -1,0 +1,10 @@
+ads_citi_full_code.txt
+.cursorrules
+.python-version
+.cursor/context/maxapi_docs.md
+*.log
+venv/
+.venv/
+*.env
+.env
+`n.env

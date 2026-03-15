@@ -1,0 +1,12 @@
+BLOCKLIST = [
+    'tg_full_project.txt',
+    'block.txt',
+    '__pycache__',
+    'bot2.py',
+    '.git',
+    '/__pycache__/',
+    'venv',
+    '.venv',
+    'logger_*',
+    'tg_error_*'
+]
