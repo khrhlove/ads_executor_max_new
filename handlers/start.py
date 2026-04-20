@@ -263,10 +263,11 @@ async def get_auth(event: MessageCreated, context: MemoryContext):
                 f'with data {event.message.body.attachments[0].payload.vcf_info}'
             )
             await bot.edit_message(
-                event.message.body.mid,
-                "К сожалению, мы не нашли привязанной учетной записи к данному номеру телефона.\n\n"
-                "Но если Вы работаете со мной в группе, то теперь Вам открыт дополнительный "
-                "функционал.\n\nПожалуйста, обратитесь в службу поддержки АДС365, для уточнения"
+                message_to_edit.message.body.mid,
+            "Извините, ваш номер телефона не зарегистрирован в сервисе АДС365.\n\n"
+            "Сначала вам необходимо добавить учётную запись с вашим номером телефона "
+            "в сервис АДС365 в раздел "
+            "<a href=\"https://lk.ads365.ru/users\">Пользователи</a>."
             )
         elif status in (1, 2):
             # Есть хотя бы одна валидная запись в АДС
